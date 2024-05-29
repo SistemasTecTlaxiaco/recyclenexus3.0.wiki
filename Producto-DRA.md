@@ -115,6 +115,9 @@ DIAGRAMA DE CLASES
 
 ![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/787b47a3-cc49-47de-993c-45ae526bba8d)
 
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/ebde3abf-e6be-4998-a7f5-8c6735754291)
+
+
 RESULTADOS
 
 https://mockitt.wondershare.com/proto/okqaSODgsad96fvPDLrSD/sharing?view_mode=device&screen=rbpU73DNGYhkFDG6b&canvasId=rcU73MeCP9Uj71Nv
