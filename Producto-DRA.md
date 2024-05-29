@@ -1,5 +1,9 @@
 ![image1](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/acc1bdb3-5118-49c0-8c8a-9a80c798ce22)
 
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/98f1776b-28f3-4f4f-bd69-a50879098aee)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/787b47a3-cc49-47de-993c-45ae526bba8d)
+
 Indice
 
 INTRODUCCION
@@ -102,6 +106,13 @@ e informar, sino también motivar y premiar el compromiso con el medio ambiente.
 
 ![image15](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/2fc04c44-869a-4488-b720-f181754e3cc4)
 
+DIAGRAMA DE CLASES 
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/4fee655b-52c7-43ed-b0fd-ee143ad943b7)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/c94cfefc-9857-482a-8efb-3d01996b90d2)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/d132313c-ba00-4ca9-9c60-ae282b62729c)
 
 RESULTADOS
 
