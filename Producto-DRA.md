@@ -1,8 +1,5 @@
 ![image1](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/acc1bdb3-5118-49c0-8c8a-9a80c798ce22)
 
-![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/98f1776b-28f3-4f4f-bd69-a50879098aee)
-
-![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/787b47a3-cc49-47de-993c-45ae526bba8d)
 
 Indice
 
@@ -113,6 +110,10 @@ DIAGRAMA DE CLASES
 ![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/c94cfefc-9857-482a-8efb-3d01996b90d2)
 
 ![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/d132313c-ba00-4ca9-9c60-ae282b62729c)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/98f1776b-28f3-4f4f-bd69-a50879098aee)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/787b47a3-cc49-47de-993c-45ae526bba8d)
 
 RESULTADOS
 
