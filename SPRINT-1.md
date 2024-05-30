@@ -24,6 +24,23 @@ PRESENTACION PARA SU VALIDACIÓN
 
 ![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/89fa4226-363e-4907-9b87-1f76fbc95847)
 
+COSTOS 
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/55520a6e-e995-4b39-a7f1-778b156a8d11)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/ab33a815-fa34-4a66-85f6-2fa4080f5952)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/282e3df7-54f0-4b71-bca6-7808f61a860e)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/b9d47352-1277-4e18-ba6c-35ce341e589a)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/84f65e8b-5a0e-4304-bf70-9d8ec4f6583d)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/b7847464-c610-41e4-bd25-485edc972965)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/d14a011d-1844-406f-b423-6c8f011aa98d)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/523ffd09-3fab-4072-b5c2-4134ee78e70a)
 
 
 
