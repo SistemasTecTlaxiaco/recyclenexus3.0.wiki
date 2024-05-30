@@ -30,6 +30,11 @@ personas a adoptar hábitos más responsables y sostenibles en su vida diaria. C
 Recycle Nexuz, el compromiso con el medio ambiente se convierte en una
 experiencia interactiva y gratificante para todos los usuarios.
 
+INTEGRANTES DE EQUIPO 
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/e14d1463-2163-4cd9-9c0c-1ea8789806d0)
+
+
 ALCANCE DE LA ARQUITECTURA
 
 La arquitectura de la plataforma Recycle Nexuz está diseñada para abarcar diversos componentes tecnológicos y funcionales que garantizan una experiencia de usuario fluida, segura y motivadora. A continuación, se detallan los aspectos clave de esta arquitectura:
