@@ -119,3 +119,91 @@ experimentar con contratos inteligentes en un entorno realista, sin comprometer
 recursos financieros. Hemos podido crear una cuenta de wallet, obtener tokens de 
 la testnet y desplegar nuestro contrato inteligente para realizar pruebas y verificar 
 su funcionalidad.
+
+DISEÑO DE UN CONTRATO INTELIGENTE 
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/b9a5a497-79c1-4fe9-8aac-62b0428c4eee)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/aaeeaf73-322f-40fb-a5a4-af8ab633b8ed)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/e1311223-6f2d-4ba5-bfdb-e3e01fab575f)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/615f9643-a1f7-4424-9335-99022cdc84ed)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/b8cacc89-9635-4397-99dd-fe041f6bb842)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/8bb8cdcc-e11f-4850-9d57-fce7349fc777)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/e371ec31-cdc1-4d66-b4b1-0426ae26d85a)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/7d3a526a-83cf-45fa-85cc-4dd9f8f11ab5)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/e59ff425-c597-40a2-9422-0a9ca5626dd3)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/5e6efa69-a39c-4357-8fc6-bc02f3ceedf0)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/9cd3f6e2-0b60-4683-a05b-44b5528efafe)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/7526f809-2f2c-4694-b4be-7d8afe231576)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/665d5fe3-112c-49e5-b1b5-2bfb074b3fd8)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/aa74b48e-8d1a-473c-8594-04f7863d8a70)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/16efc5e2-7156-400f-92a1-62becf16c0b8)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/6e01414b-b858-4354-8162-7bbcf941d053)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/6f656e42-1f00-41b5-ba8a-a36cd257d934)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/c7e1a4f7-b190-46ff-890b-2b3f6348c895)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/d12ba2bb-d1bd-41e1-b9e6-1b97458de8d1)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/3965c07e-9f8e-4ac0-ad40-7dd3e1a882eb)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/6c7b78b7-2e09-4561-b4a2-83611324b9f8)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/8fa58f74-47e8-4e25-ae2b-66b9abef6015)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/92aa924e-df1b-4739-804f-2e6230c8840b)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/12ce9adf-74d9-4da7-af97-5f1769a6aaf9)
+
+![image](https://github.com/SistemasTecTlaxiaco/recyclenexus3.0/assets/90206458/f161e21b-4058-462d-80a7-efcae4dba54a)
+
+ 
+Resultados. 
+
+Como resultado de la práctica, se logró la implementación exitosa de nuevos 
+métodos en el código de la aplicación descentralizada (DApp). Estos métodos 
+agregan funcionalidades clave que mejoran la experiencia del usuario y amplían 
+las capacidades de la DApp en términos de registro de usuarios, carga de 
+evidencia de reciclaje, verificación de evidencia existente y gestión de 
+recompensas en forma de tokens. 
+Los métodos implementados permiten a los usuarios registrarse en la plataforma, 
+cargar evidencia de reciclaje en forma de materiales reciclados junto con la 
+cantidad correspondiente, verificar la autenticidad de la evidencia existente y 
+gestionar las recompensas obtenidas por sus acciones de reciclaje. Estas nuevas 
+capacidades proporcionan a los usuarios un mayor control sobre su participación 
+en la DApp y les permiten contribuir activamente a iniciativas de reciclaje y 
+sostenibilidad. 
+
+CONCLUSIÓN 
+
+En conclusión, la práctica de implementación de nuevos métodos en el código de 
+la aplicación descentralizada (DApp) ha sido un paso significativo hacia la mejora 
+y expansión de las funcionalidades de la plataforma de reciclaje de basura basada 
+en recompensas de tokens.  
+La implementación de métodos para el registro de usuarios, carga de evidencia de 
+reciclaje, verificación de evidencia existente y gestión de recompensas en forma 
+de tokens va permitir a los usuarios involucrarse más activamente en el proceso 
+de reciclaje y contribuir de manera significativa a la sostenibilidad ambiental. Estos 
+nuevos métodos brindan a los usuarios mayor control sobre sus acciones dentro 
+de la plataforma y les permiten ser recompensados de manera justa por sus 
+contribuciones al reciclaje. 
+Además, la implementación de los métodos se llevó a cabo siguiendo las mejores 
+prácticas de desarrollo de software y garantizando la seguridad y la integridad de 
+la DApp. Esto demuestra un compromiso continuo con la calidad y la excelencia 
+en el desarrollo de aplicaciones descentralizadas basadas en tecnología 
+blockchain. 
